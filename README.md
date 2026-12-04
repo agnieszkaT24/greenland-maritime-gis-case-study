@@ -26,7 +26,6 @@ The project combines Geographic Information Systems (GIS), Automatic Identificat
 *Figure 1. Geographical extent of the study area.*
 
 
-
 The primary study area extends along the southwestern coast of Greenland, approximately from the Arctic Circle to Cape Farewell.
 
 The port connectivity component adopts a broader geographical scope to examine connections between Greenlandic and international ports.
