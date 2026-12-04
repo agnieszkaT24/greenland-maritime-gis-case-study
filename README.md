@@ -43,6 +43,9 @@ The port connectivity component adopts a broader geographical scope to examine c
 
 ## Methodology
 
+![Study area – Southwest Greenland](greenland_methodology.png)
+
+
 ### Part I — Maritime Traffic and Spatial Organization
 
 The first component focuses on the spatial and temporal characterization of maritime activities using AIS observations and GIS-based analytical methods.
@@ -94,6 +97,7 @@ The analytical approach distinguishes statistical associations from causal relat
 ![Study area – Southwest Greenland](figures/bathymetry.png)
 
 *Figure 5. Bathymetry along Southwest Greenland.*
+
 
 
 ![Study area - Southwest Greenland](figures/bottom_temp_dynamics.png)
