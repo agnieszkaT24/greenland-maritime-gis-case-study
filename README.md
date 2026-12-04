@@ -86,6 +86,10 @@ The statistical workflow includes:
 
 The analytical approach distinguishes statistical associations from causal relationships and considers the limitations of AIS observations as indicators of fishing activity.
 
+![Study area – Southwest Greenland](figures/sea_ice_dynamics.png)
+
+*Figure 2. Sea-ice edge dynamics along Southwest Greenland for three selected fortnights between March and June 2026. Sea-ice concentration is classified using a 15% threshold, corresponding to the ice-edge definition adopted in the environmental analysis. The maps are derived independently of AIS observations and illustrate the environmental preprocessing methodology.*
+
 ## Tools and Technologies
 
 - **QGIS:** Spatial processing, vector and raster analysis, spatial joins, grid construction and cartographic visualization.
