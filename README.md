@@ -21,7 +21,7 @@ The project combines Geographic Information Systems (GIS), Automatic Identificat
 
 ## Study Area
 
-![Study area – Southwest Greenland](figures/study-area.png)
+![Study area – Southwest Greenland](C:\Users\atram\Documents\AMU\project\Greenland public\figures/study-area.png)
 
 *Figure 1. Geographical extent of the study area.*
 
