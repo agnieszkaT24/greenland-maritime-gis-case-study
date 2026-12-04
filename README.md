@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-This project investigates the spatial and temporal organization of maritime traffic along the southwestern coast of Greenland, with particular attention to fishing activity, maritime connectivity and marine environmental conditions.
+This project investigates the spatial and temporal organization of maritime traffic along the southwestern coast of Greenland, with attention to fishing activity, maritime connectivity and marine environmental conditions.
 
 The study is situated within the broader context of Arctic environmental change, fisheries, mineral resource development and the evolving strategic importance of Greenland.
 
