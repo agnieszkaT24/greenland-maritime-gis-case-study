@@ -90,6 +90,23 @@ The analytical approach distinguishes statistical associations from causal relat
 
 *Figure 2. Sea-ice edge dynamics along Southwest Greenland for three selected fortnights between March and June 2026. Sea-ice concentration is classified using a 15% threshold, corresponding to the ice-edge definition adopted in the environmental analysis. The maps are derived independently of AIS observations and illustrate the environmental preprocessing methodology.*
 
+
+![Study area – Southwest Greenland](figures/bathymetry.png)
+
+*Figure 5. Bathymetry along Southwest Greenland.*
+
+
+![Study area - Southwest Greenland](figures/bottom_temp_dynamics.png)
+
+*Figure 6. Fortnightly median bottom-water potential temperature along Southwest Greenland for three selected periods between March and June 2026.*
+
+
+The maps above illustrate the marine environmental datasets used in the analysis, including sea-ice concentration, bathymetry and modelled bottom-water potential temperature.
+
+Environmental conditions are presented independently of AIS observations. These illustrations provide geographical and environmental context for the methodology without disclosing maritime traffic data or AIS-derived analytical results.
+
+Data sources: Copernicus Marine Service and GEBCO
+
 ## Tools and Technologies
 
 - **QGIS:** Spatial processing, vector and raster analysis, spatial joins, grid construction and cartographic visualization.
