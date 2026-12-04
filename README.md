@@ -43,7 +43,7 @@ The port connectivity component adopts a broader geographical scope to examine c
 
 ## Methodology
 
-![Study area – Southwest Greenland](greenland_methodology.png)
+![Study area – Southwest Greenland](greenland-methodology.png)
 
 
 ### Part I — Maritime Traffic and Spatial Organization
